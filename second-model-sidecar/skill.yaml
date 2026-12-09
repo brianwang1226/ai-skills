@@ -1,0 +1,5 @@
+name: "second-model-sidecar"
+title: "Second-Model Sidecar"
+description: "Delegate suitable subtasks to a second, faster or cheaper model and cross-verify its output before using it."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -15,7 +15,6 @@ Sato's personal collection of AI skill packages. Each skill lives in its own fol
 | [local-computer-delivery](local-computer-delivery/) | Deliver files, programs or extensions to the user's own computer via a hosted link or exact steps they run themselves, never by promising a direct write to their desktop. 文件发到用户自己电脑：给托管链接或让用户自己跑的步骤，绝不承诺直接写桌面。 |
 | [scrapling](scrapling/) | Scrape public web pages into structured data with Scrapling — static Fetcher first, stealth browser for JS-rendered or lightly protected pages. 网页结构化抓取。 |
 | [second-model-sidecar](second-model-sidecar/) | Delegate suitable subtasks to a second, faster or cheaper model and cross-verify its output before using it. 第二模型外置大脑：委托、标注来源、交叉核对。 |
-| [web-research-refusal-recovery](web-research-refusal-recovery/) | Research topics across public web sources with verification, and diagnose AI refusals to complete the answerable parts within safety boundaries. 公开网络检索加信息核实，遇到拒绝时诊断原因、在安全边界内完成能答的部分。 |
 | [x-post-fetch](x-post-fetch/) | Read an X (Twitter) post's full text, author thread, replies, quotes and articles over plain HTTPS without a browser or login. 免登录读 X 帖子全文和整串。带 `scripts/`，依赖与运行方法见它自己的 SKILL.md 安装一节。 |
 
 ## Install（给别的 AI 安装）
@@ -46,9 +45,6 @@ custom-skills/
 │   ├── SKILL.md
 │   └── skill.yaml
 ├── second-model-sidecar/
-│   ├── SKILL.md
-│   └── skill.yaml
-├── web-research-refusal-recovery/
 │   ├── SKILL.md
 │   └── skill.yaml
 └── x-post-fetch/

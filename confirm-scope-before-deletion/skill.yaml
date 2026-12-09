@@ -1,0 +1,5 @@
+name: "confirm-scope-before-deletion"
+title: "Confirm Scope Before Deletion"
+description: "Confirm the exact item and scope with the user before any irreversible deletion or replacement, and report only progress you have verified."
+category: "Work and knowledge"
+include_in_prompt: false

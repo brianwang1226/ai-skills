@@ -1,0 +1,5 @@
+name: "ai-refusal-diagnosis"
+title: "AI Refusal Diagnosis"
+description: "Diagnose AI safety refusals, detect over-refusal and false-positive content filtering, improve legitimate requests, and provide safe alternatives."
+category: "Work and knowledge"
+include_in_prompt: false

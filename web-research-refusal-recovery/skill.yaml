@@ -1,0 +1,5 @@
+name: "web-research-refusal-recovery"
+title: "Web Research & Refusal Recovery"
+description: "Research topics across public web sources with verification, and diagnose AI refusals to complete the answerable parts within safety boundaries."
+category: "Work and knowledge"
+include_in_prompt: false

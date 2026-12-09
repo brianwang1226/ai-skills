@@ -1,0 +1,5 @@
+name: "douyin-video-extraction"
+title: "Douyin Video Extraction"
+description: "Download or analyze a Douyin video from its share link without login by capturing the detail response with a stealth browser."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "last30days"
+title: "Last30Days Cross-Platform Research"
+description: "Research a topic across news, social platforms and public APIs in parallel, then merge, dedupe and rank findings by real engagement into a sourced report."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "scrapling"
+title: "Scrapling Web Scraping"
+description: "Scrape public web pages into structured data with Scrapling — static Fetcher first, stealth browser for JS-rendered or lightly protected pages."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "local-computer-delivery"
+title: "Local Computer Delivery"
+description: "Deliver files, programs or extensions to the user's own computer via a hosted link or exact steps they run themselves, never by promising a direct write to their desktop."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "x-post-fetch"
+title: "X Post Fetch"
+description: "Read an X (Twitter) post's full text, author thread, replies, quotes and articles over plain HTTPS without a browser or login."
+category: "Work and knowledge"
+include_in_prompt: false

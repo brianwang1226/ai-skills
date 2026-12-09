@@ -19,11 +19,39 @@ Sato's personal collection of AI skill packages. Each skill lives in its own fol
 
 ## Install（给别的 AI 安装）
 
-Copy the skill folder into that AI's custom-skills directory, e.g.:
+Copy the skill folders into that AI's custom-skills directory. The layout is the same for every skill — a folder named after the skill, with `SKILL.md` and `skill.yaml` inside; the two script skills also carry a `scripts/` folder:
 
 ```
-custom-skills/ai-refusal-diagnosis/SKILL.md
-custom-skills/ai-refusal-diagnosis/skill.yaml
+custom-skills/
+├── ai-refusal-diagnosis/
+│   ├── SKILL.md
+│   └── skill.yaml
+├── confirm-scope-before-deletion/
+│   ├── SKILL.md
+│   └── skill.yaml
+├── douyin-video-extraction/
+│   ├── SKILL.md
+│   ├── skill.yaml
+│   └── scripts/
+│       ├── stealth_cap.py
+│       └── chain_proxy.py
+├── last30days/
+│   ├── SKILL.md
+│   └── skill.yaml
+├── local-computer-delivery/
+│   ├── SKILL.md
+│   └── skill.yaml
+├── scrapling/
+│   ├── SKILL.md
+│   └── skill.yaml
+├── second-model-sidecar/
+│   ├── SKILL.md
+│   └── skill.yaml
+└── x-post-fetch/
+    ├── SKILL.md
+    ├── skill.yaml
+    └── scripts/
+        └── x_thread.py
 ```
 
 Then ask it to search its skills for the skill name to verify it is installed.

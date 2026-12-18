@@ -57,3 +57,15 @@ custom-skills/
 Then ask it to search its skills for the skill name to verify it is installed.
 
 Skills with a `scripts/` folder (douyin-video-extraction, x-post-fetch) need their scripts copied along, and their dependencies installed as described in their own SKILL.md "Install & verify" section. Scripts are copied as-is and never run during installation.
+
+## Third-party backups（第三方备份，非原创，不出售）
+
+Backups of third-party skills Brian uses, kept here so they can be restored
+after a Muse reset. Each folder keeps its upstream author attribution,
+license, and restore steps. Not original work of this repo, not for sale.
+
+| Skill | Upstream | License |
+|---|---|---|
+| [muse-xkit](third-party/muse-xkit/) | Jonnyhlkw/muse-xkit | MIT |
+| [rea-video](third-party/rea-video/) | JuneYaooo/rea-video | Apache-2.0 |
+| [ai-video-replica](third-party/ai-video-replica/) | hiwise/qm-muse-skill | MIT |

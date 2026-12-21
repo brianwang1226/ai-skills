@@ -69,3 +69,4 @@ license, and restore steps. Not original work of this repo, not for sale.
 | [muse-xkit](third-party/muse-xkit/) | Jonnyhlkw/muse-xkit | MIT |
 | [rea-video](third-party/rea-video/) | JuneYaooo/rea-video | Apache-2.0 |
 | [ai-video-replica](third-party/ai-video-replica/) | hiwise/qm-muse-skill | MIT |
+| [gemini-api-cli](third-party/gemini-api-cli/) | google-gemini/gemini-api-cli（Google 官方） | Apache-2.0 |
